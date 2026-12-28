@@ -1,6 +1,6 @@
 {
-  "name": "قلمیار",
-  "short_name": "قلمیار",
+  "name": "Galam Yar",
+  "short_name": "Galam Yar",
   "start_url": "/GALAM_YAR/",
   "scope": "/GALAM_YAR/",
   "display": "standalone",
@@ -19,5 +19,6 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
-  ]
+  ],
+  "id": "com.ghalamyar.app"
 }
