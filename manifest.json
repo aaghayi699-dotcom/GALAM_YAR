@@ -1,24 +1,23 @@
-{
-  "name": "Galam Yar",
-  "short_name": "Galam Yar",
-  "start_url": "/GALAM_YAR/",
-  "scope": "/GALAM_YAR/",
-  "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#4f46e5",
-  "icons": [
-    {
-      "src": "/GALAM_YAR/icons/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "/GALAM_YAR/icons/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
-  ],
-  "id": "com.ghalamyar.app"
-}
+   {
+     "name": "قلمیار",
+     "short_name": "قلمیار",
+     "start_url": "/GALAM_YAR/",
+     "scope": "/GALAM_YAR/",
+     "display": "standalone",
+     "background_color": "#ffffff",
+     "theme_color": "#4f46e5",
+     "icons": [
+       {
+         "src": "icon-192.png",
+         "sizes": "192x192",
+         "type": "image/png",
+         "purpose": "any maskable"
+       },
+       {
+         "src": "icon-512.png",
+         "sizes": "512x512",
+         "type": "image/png",
+         "purpose": "any maskable"
+       }
+     ]
+   }
