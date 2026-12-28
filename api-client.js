@@ -65,11 +65,6 @@ window.GhalamYarAPI = (() => {
       return readBroadcast(started, onProgress);
     },
     async getChannels() { return (await (await request('/api/channels')).json()).channels; },
-    async analyzeChannel(url) {
-      return (await (await request('/api/channels/analyze', {
-        method: 'POST', body: JSON.stringify({ url })
-      })).json());
-    },
     async syncChannels(channels) { return (await (await request('/api/channels', { method: 'POST', body: JSON.stringify(channels) })).json()); },
     async createTask(task) { return (await (await request('/api/tasks', { method: 'POST', body: JSON.stringify(task) })).json()); },
   };
