@@ -1,11 +1,11 @@
 /* Offline shell cache scoped to the app directory (works on GitHub Pages subpaths). */
-const CACHE_NAME = 'ghalamyar-pwa-v11';
+const CACHE_NAME = 'ghalamyar-pwa-v15';
 const APP_BASE = new URL('./', self.registration.scope);
 const INDEX_URL = new URL('index.html', APP_BASE).href;
 const CORE_ASSETS = [
-  '', 'index.html', 'manifest.json', 'app.js', 'app.js?v=10',
-  'api-client.js', 'api-integration.js', 'api-integration.js?v=2',
-  'polish.css', 'icon.svg', 'icons/icon-192.png', 'icons/icon-512.png'
+  '', 'index.html', 'manifest.json', 'app.js', 'app.js?v=13',
+  'api-client.js', 'api-client.js?v=2', 'api-integration.js', 'api-integration.js?v=5',
+  'polish.css', 'polish.css?v=9', 'icon.svg', 'icons/icon-192.png', 'icons/icon-512.png'
 ].map(path => new URL(path || './', APP_BASE).href);
 
 self.addEventListener('install', event => {
