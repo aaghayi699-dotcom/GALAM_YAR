@@ -1,6 +1,6 @@
 // Same-origin by default. Configure API URL/token before loading this file when hosted separately.
 window.GHALAMYAR_API_CONFIG = window.GHALAMYAR_API_CONFIG || {
-  baseUrl: "",
+  baseUrl: "https://galam-yar.apps.teh11.abrhapaas.com",
   token: "",
 };
 window.GhalamYarAPI = (() => {
